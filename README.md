@@ -1,6 +1,6 @@
 # Razorpay Landing Page Clone
 
-A responsive landing page inspired by Razorpay's official website, built using **HTML**, **Tailwind CSS**, and **PostCSS**.  
+A responsive landing page inspired by Razorpay's official website, built using HTML, Tailwind CSS, and PostCSS.
 This project demonstrates modern UI design practices, utility-first CSS styling, and a fully responsive layout without using JavaScript frameworks.
 
 ---
@@ -65,12 +65,6 @@ This project demonstrates modern UI design practices, utility-first CSS styling,
 
 5. Open `index.html` in your browser.
 
----
-
-## 📸 Preview
-
-![Preview Screenshot](images/preview.png)  
-*(Add a screenshot of your project here)*
 
 ---
 
